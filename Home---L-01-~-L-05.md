@@ -38,7 +38,7 @@ Code Editors :
     </html>
     
 * #### < meta charset="UTF-8" /> 
-        The Standard characters set that supports more language ex. [Ar , En] at the same 
+        The Standard Unicode Transformation Format that supports more language ex. [Ar , En] at the same 
         time without problems - *Must be added to your page*
 * #### < meta name="description" content="Describtion of the Website" />
         The Describtion of the Website that appears in google search under the site name
