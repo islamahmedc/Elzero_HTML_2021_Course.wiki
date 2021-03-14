@@ -5,6 +5,8 @@ Code Editors :
 - [Visual Studio Code](https://code.visualstudio.com/download)
 - [Atom](https://atom.io/)
 
+***
+
 ### 03 - First Project And First Page
     <html>
       <head>
@@ -21,6 +23,8 @@ Code Editors :
         Contains instructions and informations about the pages
 * #### <title> </title>   
         The tab name - site name in google search 
+
+***
 
 ### 04 - Head And Nested Elements
     <html>
@@ -50,6 +54,8 @@ Code Editors :
         Javascript Code is added here
 * #### < link rel="stylesheet" href="">
         To link the other files to the HTML page ex. [CSS style file]
+
+***
 
 ### 05 - Comments And Use Cases
 * #### HTML Comment
